@@ -1,0 +1,37 @@
+.container {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.containerButtons {
+    display: flex;
+    gap: 8px;
+}
+
+.no_active_button, .active {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ECECEB;
+    background: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #B2B3B9;
+}
+
+.active {
+     background: #797FEA;
+     color: #fff;
+}
+
+.arrowButton {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    height: 20px;
+}
+
+.arrowButton:last-child {
+    rotate: 180deg;
+}

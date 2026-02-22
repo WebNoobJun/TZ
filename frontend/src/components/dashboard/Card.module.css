@@ -1,0 +1,108 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-direction: row;
+  border-top: 1px solid #e2e2e2;
+  border-bottom: 1px solid #e2e2e2;
+  padding: 11px 18px;
+  box-sizing: border-box;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+}
+
+.images {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ececeb;
+  border-radius: 8px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 177px;
+}
+
+.titleProduct {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nameProduct {
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+}
+
+.title {
+  font-weight: 700;
+  margin: 0;
+}
+
+.category {
+  color: #b2b3b9;
+  font-size: 14px;
+  font-weight: 300;
+  margin: 0;
+}
+
+.filters {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 157px;
+}
+
+.filters > p {
+  text-align: center;
+}
+
+.brand {
+  width: 118px;
+  font-weight: 600;
+}
+
+.article {
+  width: 172px;
+}
+
+.estimation {
+  width: 125px;
+}
+
+.price {
+  width: 160px;
+}
+
+.options {
+  width: 133px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.btnAdd {
+  width: 52px;
+  height: 27px;
+  border-radius: 23px;
+  background-color: #242edb;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.btnOption {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+}
